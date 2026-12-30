@@ -1,0 +1,8 @@
+{
+  "name": "A NOVA — AI Student Support",
+  "description": "Early student support and intervention platform helping schools notice attendance and academic shifts early.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
